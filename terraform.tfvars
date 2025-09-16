@@ -1,0 +1,12 @@
+project_id = "archy-scarcebytes"
+project_name = "mcp-bigquery"
+region = "us-central1"
+bigquery_location = "US"
+bigquery_datasets = ["public"]
+allow_public_access = true
+create_sample_data = false
+min_instances = 0
+max_instances = 10
+cpu_limit = "1"
+memory_limit = "512Mi"
+mcp_api_key = "mcp_euzj2hYK0-MboHa45DucWq-CtJD-AAiRyvgelCwLSbQ"
